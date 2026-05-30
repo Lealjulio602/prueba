@@ -1,0 +1,47 @@
+body{
+	background: url(../img/black.webp);
+	font-family: verdana;
+}
+
+header,main,footer{background: white;
+ width: 70%;
+ margin: 10px auto;
+ padding: 15px;
+ border-radius: 20px}
+/*centrar texto en header y en footer*/
+header,footer{text-align: center;}
+
+/*texto de caja main justificado y con mayor interliniado*/
+
+main p{text-align: justify;
+line-height: 32px}
+
+main:hover{
+	background: black;
+	color: white;
+}
+
+header:hover{
+	background: darkred;
+	color: red;
+}
+
+
+footer:hover{
+	background: skyblue;
+	color: blue;
+}
+
+.volver a {background: white;
+	    color: black;
+		border: 2px solid black;
+		display: inline-block;
+		padding: 5px 10px;
+		border-radius: 5px;
+		text-decoration: none;
+		display: inline-block;
+
+}
+
+.volver:hover a{background: skyblue;
+ }
